@@ -1,0 +1,4 @@
+Depuis ce dossier :
+Validation : xmllint --noout --schema xsd/fouille.xsd exemples/grille_vide.xml
+Dessin     : xsltproc -o svg/grille_vide.svg xsl/fouille.xsl exemples/grille_vide.xml
+Les exemples sont des coquilles vides à remplir.
