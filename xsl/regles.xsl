@@ -4,7 +4,6 @@
 
   <!-- un template connu comme une fonction ou l'on vérifie à chaque fois le bon nombre attendu-->
   <xsl:template name="verifier-regles">
-    <text x="20" y="620" fill="red" font-size="14">
       <xsl:call-template name="verifier-type">
         <xsl:with-param name="type" select="'dinosaure'"/> <!-- "'dinosaure'" = "dinosaure" sous forme de texte -->
         <xsl:with-param name="attendu" select="1"/>
@@ -22,7 +21,7 @@
         <xsl:with-param name="attendu" select="4"/>
       </xsl:call-template>
       <xsl:call-template name="verifier-chevauchement"/> <!-- verifie les chevauchements-->
-    </text>
+      <xsl:call-template name="verifier-contact"/> <!-- verifie les contacts-->
   </xsl:template>
 
   <!-- on vérifie et si c'est différent à ce moment la on écrit qu'elle est incomplete. -->
@@ -52,6 +51,27 @@
         Chevauchement : <xsl:value-of select="$id1"/> et <xsl:value-of select="@id"/>
         sur la case <xsl:value-of select="$c"/><xsl:value-of select="$l"/>
       </tspan>
+    </xsl:for-each>
+  </xsl:for-each>
+</xsl:template>
+
+<!-- Vérification des contacts entre vestiges -->
+
+<xsl:template name="verifier-contact">
+  <xsl:for-each select="/fouille/vestiges/vestige/case">
+    <xsl:variable name="c1" select="string-length(substring-before('ABCDEFGHIJ', @col))"/> <!-- transformation des lettres en string pour pouvoir calculer les positions -->
+    <xsl:variable name="l1" select="@lig"/>
+    <xsl:variable name="id1" select="../@id"/>
+    <xsl:variable name="nom1" select="concat(@col, @lig)"/>
+    <xsl:for-each select="../following-sibling::vestige/case"> <!-- following-sibling = on ne regarde que les vestiges suivants pour éviter les doublons-->
+      <xsl:variable name="dc" select="string-length(substring-before('ABCDEFGHIJ', @col)) - $c1"/>
+      <xsl:variable name="dl" select="@lig - $l1"/>
+      <xsl:if test="$dc*$dc &lt;= 1 and $dl*$dl &lt;= 1 and ($dc != 0 or $dl != 0)"> <!-- &lt;= remplace le < interdit en XML, ($dc != 0 or $dl != 0) = exclut le cas de la meme case car chevauchement donc regle précédente -->
+        <tspan x="20" dy="1.4em">
+          Contact : <xsl:value-of select="$id1"/> (<xsl:value-of select="$nom1"/>)
+          et <xsl:value-of select="../@id"/> (<xsl:value-of select="@col"/><xsl:value-of select="@lig"/>)
+        </tspan>
+      </xsl:if>
     </xsl:for-each>
   </xsl:for-each>
 </xsl:template>

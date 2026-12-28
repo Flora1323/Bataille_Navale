@@ -4,5 +4,17 @@
     <tspan x="20" dy="1.4em">
         Chevauchement : s2 et p4
         sur la case A6</tspan>
+    <tspan x="20" dy="1.4em">
+          Contact : s2 (A5)
+          et p4 (A6)
+        </tspan>
+    <tspan x="20" dy="1.4em">
+          Contact : s2 (A5)
+          et p4 (B6)
+        </tspan>
+    <tspan x="20" dy="1.4em">
+          Contact : s2 (A6)
+          et p4 (B6)
+        </tspan>
   </text>
 </svg>

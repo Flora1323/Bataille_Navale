@@ -27,18 +27,7 @@
     </vestige>
 
     <!-- 4 poignards (2 cases) -->
-    <vestige id="p1" type="poignard">
-      <case col="A" lig="1"/><case col="B" lig="1"/>
-    </vestige>
-    <vestige id="p2" type="poignard">
-      <case col="J" lig="3"/><case col="J" lig="4"/>
-    </vestige>
-    <vestige id="p3" type="poignard">
-      <case col="F" lig="6"/><case col="F" lig="7"/>
-    </vestige>
-    <vestige id="p4" type="poignard">
-      <case col="A" lig="8"/><case col="B" lig="8"/>
-    </vestige>
+    <!-- SUPPRIMER POUR LES TESTS-->
   </vestiges>
   <coups/>
 </fouille>
