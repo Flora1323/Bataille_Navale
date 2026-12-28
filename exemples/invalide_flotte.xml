@@ -8,23 +8,8 @@
     </vestige>
 
     <!-- 2 sarcophages (4 cases) -->
-    <vestige id="s1" type="sarcophage">
-      <case col="G" lig="1"/><case col="H" lig="1"/><case col="I" lig="1"/><case col="J" lig="1"/>
-    </vestige>
-    <vestige id="s2" type="sarcophage">
-      <case col="A" lig="3"/><case col="A" lig="4"/><case col="A" lig="5"/><case col="A" lig="6"/>
-    </vestige>
 
     <!-- 3 statues (3 cases) -->
-    <vestige id="t1" type="statue">
-      <case col="D" lig="1"/><case col="D" lig="2"/><case col="D" lig="3"/>
-    </vestige>
-    <vestige id="t2" type="statue">
-      <case col="F" lig="3"/><case col="G" lig="3"/><case col="H" lig="3"/>
-    </vestige>
-    <vestige id="t3" type="statue">
-      <case col="J" lig="6"/><case col="J" lig="7"/><case col="J" lig="8"/>
-    </vestige>
 
     <!-- 4 poignards (2 cases) -->
     <!-- SUPPRIMER POUR LES TESTS-->
