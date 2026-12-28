@@ -1,5 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <fouille>
-  <vestiges/>
+  <vestiges>
+    <vestige id="d1" type="dinosaure">
+      <case col="E" lig="10"/><case col="F" lig="10"/><case col="G" lig="10"/>
+      <case col="H" lig="10"/><case col="I" lig="10"/><case col="J" lig="10"/>
+    </vestige>
+    <vestige id="s1" type="sarcophage">
+      <case col="G" lig="1"/><case col="H" lig="1"/><case col="I" lig="1"/><case col="J" lig="1"/>
+    </vestige>
+    <vestige id="s2" type="sarcophage">
+      <case col="A" lig="3"/><case col="A" lig="4"/><case col="A" lig="5"/><case col="A" lig="6"/>
+    </vestige>
+    <vestige id="t1" type="statue">
+      <case col="D" lig="1"/><case col="D" lig="2"/><case col="D" lig="3"/>
+    </vestige>
+    <vestige id="t2" type="statue">
+      <case col="F" lig="3"/><case col="G" lig="3"/><case col="H" lig="3"/>
+    </vestige>
+    <vestige id="t3" type="statue">
+      <case col="J" lig="6"/><case col="J" lig="7"/><case col="J" lig="8"/>
+    </vestige>
+    <vestige id="p1" type="poignard">
+      <case col="A" lig="1"/><case col="B" lig="1"/>
+    </vestige>
+    <vestige id="p2" type="poignard">
+      <case col="J" lig="3"/><case col="J" lig="4"/>
+    </vestige>
+    <vestige id="p3" type="poignard">
+      <case col="F" lig="6"/><case col="F" lig="7"/>
+    </vestige>
+    <vestige id="p4" type="poignard">
+      <case col="A" lig="6"/><case col="B" lig="6"/>
+    </vestige>
+  </vestiges>
   <coups/>
 </fouille>

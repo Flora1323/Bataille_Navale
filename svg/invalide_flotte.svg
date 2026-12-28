@@ -1,2 +1,14 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="700"/>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="700">
+  <text x="20" y="620" fill="red" font-size="14">
+    <tspan x="20" dy="1.4em">
+        Flotte incomplète : 0sarcophage
+        au lieu de 2</tspan>
+    <tspan x="20" dy="1.4em">
+        Flotte incomplète : 0statue
+        au lieu de 3</tspan>
+    <tspan x="20" dy="1.4em">
+        Flotte incomplète : 0poignard
+        au lieu de 4</tspan>
+  </text>
+</svg>

@@ -1,5 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <fouille>
-  <vestiges/>
+  <vestiges>
+    <!-- 1 dinosaure (6 cases) -->
+    <vestige id="d1" type="dinosaure">
+      <case col="E" lig="10"/><case col="F" lig="10"/><case col="G" lig="10"/>
+      <case col="H" lig="10"/><case col="I" lig="10"/><case col="J" lig="10"/>
+    </vestige>
+
+    <!-- 2 sarcophages (4 cases) -->
+
+    <!-- 3 statues (3 cases) -->
+
+    <!-- 4 poignards (2 cases) -->
+    <!-- SUPPRIMER POUR LES TESTS-->
+  </vestiges>
   <coups/>
 </fouille>
